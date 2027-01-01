@@ -21,7 +21,7 @@ serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 sha2 = "0.11"
 thiserror = "2"
-xcap = { version = "0.9", features = ["wgc"] }
+xcap = { version = "0.10", features = ["wgc"] }
 tracing = "0.1"
 tracing-subscriber = { version = "0.3", features = ["env-filter"] }
 tracing-appender = "0.2"
@@ -30,7 +30,7 @@ unicode-normalization = "0.1"
 trash = "5"
 tauri-plugin-opener = "2"
 tauri-plugin-dialog = "2"
-rusqlite = { version = "0.40.2", features = ["bundled"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
 reqwest = { version = "0.13.5", default-features = false, features = ["blocking", "native-tls", "charset", "http2", "system-proxy"] }
 chrono = { version = "0.4.45", default-features = false, features = ["std"] }
 aes-gcm = "0.11"
@@ -47,7 +47,7 @@ objc2-core-graphics = "0.3.2"
 objc2-app-kit = { version = "0.3.2", default-features = false, features = ["std", "NSPasteboard", "NSResponder", "NSWindow", "NSWorkspace"] }
 
 [target.'cfg(target_os = "windows")'.dependencies]
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Foundation",
     "Foundation_Collections",
     "Globalization",
